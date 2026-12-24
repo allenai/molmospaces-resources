@@ -88,7 +88,7 @@ ON_DEMAND_SUBSTRING = {
 SOURCE_OVERRIDES: dict[tuple[str, str], dict[str, Any]] = {
     ("objects", "objaverse"): {**ON_DEMAND_SUBSTRING},
     ("grasps", "droid_ycb"): {**ON_DEMAND_SUBSTRING},
-    ("grasps", "drod_objaverse"): {**ON_DEMAND_SUBSTRING},
+    ("grasps", "droid_objaverse"): {**ON_DEMAND_SUBSTRING},
     ("scenes", "rlbench"): {"archive_index": None},
     ("robots", "humans_rocketbox"): {**ON_DEMAND_SUBSTRING},
     ("robots", "humans_rocketbox_articulated"): {**ON_DEMAND_SUBSTRING},
